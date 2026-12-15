@@ -42,6 +42,13 @@ Sebagian besar bisa dicoba langsung di browser, tanpa instalasi:
 - [NUSA](https://antonocik.github.io/NUSA/) — situs studio arsitektur, ditulis dari nol
 - [Marbel AI](https://antonocik.github.io/MarbelAI/) — ruang kerja chat AI
 
+Eksperimen kecil yang juga jalan di browser:
+
+- [VOLTRA](https://antonocik.github.io/voltra-ev/) — landing brand EV fiktif
+- [TensorFlow.js Image Detector](https://antonocik.github.io/tfjs-image-detector/) — klasifikasi gambar dan deteksi objek, tanpa upload
+- [TV Word](https://antonocik.github.io/tv-word-online/) — browser channel IPTV publik
+- [BrainMetrics](https://antonocik.github.io/brainmetrics-iq-test/) — kuis psikometri dengan laporan skor
+
 ## Teknologi
 
 <p align="left">

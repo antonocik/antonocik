@@ -41,6 +41,13 @@ Most of these run straight in the browser, no install:
 - [NUSA](https://antonocik.github.io/NUSA/) — architecture studio site, written from scratch
 - [Marbel AI](https://antonocik.github.io/MarbelAI/) — AI chat workspace
 
+Smaller experiments that also run in the browser:
+
+- [VOLTRA](https://antonocik.github.io/voltra-ev/) — landing page for a fictional EV brand
+- [TensorFlow.js Image Detector](https://antonocik.github.io/tfjs-image-detector/) — image classification and object detection, no upload
+- [TV Word](https://antonocik.github.io/tv-word-online/) — public IPTV channel browser
+- [BrainMetrics](https://antonocik.github.io/brainmetrics-iq-test/) — psychometric quiz with a score report
+
 ## Stack
 
 <p align="left">
