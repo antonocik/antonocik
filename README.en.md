@@ -1,0 +1,74 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1d4ed8&height=180&section=header&text=Antono&fontSize=54&fontColor=ffffff&animation=fadeIn&desc=Full-stack%20developer%20%C2%B7%20Indonesia&descSize=16&descAlignY=62" width="100%" alt="Antono — full-stack developer" />
+
+I build AI content pipelines, internal systems and web apps.
+
+<a href="mailto:antonocik1@gmail.com"><img src="https://img.shields.io/badge/Email-antonocik1%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/antonocik?tab=repositories"><img src="https://img.shields.io/badge/Repositories-all%20projects-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
+
+</div>
+
+## About
+
+Full-stack developer and computational chemist based in Indonesia. I work mostly in
+Python, TypeScript and PHP, and the projects I keep coming back to are the ones that
+take a slow manual job and turn it into a pipeline that runs itself.
+
+- **AI content pipelines** — research, script, narration, render and publish, wired end to end.
+- **Internal systems** — ERP, hospital, attendance and intranet apps, built on PHP/MySQL with AdminLTE.
+- **Front-end craft** — Vue, React and Three.js when a project deserves more than a template.
+
+## Selected work
+
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [ai-content-generator](https://github.com/antonocik/ai-content-generator) | Content API and web UI for blog posts, captions, emails and ad copy. Provider-agnostic, works offline with no API key. | Python · FastAPI |
+| [storyreel-studio](https://github.com/antonocik/storyreel-studio) | Turns a story idea into a finished video: LLM script, AI art, narration, subtitles, ffmpeg assembly. | Python · FastAPI · ffmpeg |
+| [lumora-studio](https://github.com/antonocik/lumora-studio) | Browser film studio. One brief becomes a six-scene storyboard, captions, archive visuals and a WebM export — no login, no API key. | TypeScript · Vite |
+| [SIMRS](https://github.com/antonocik/SIMRS) | Hospital management system: registration, medical records, pharmacy, billing and a queue display, with per-module permissions and an audit log. | PHP · MySQL · AdminLTE |
+| [MacFolio](https://github.com/antonocik/MacFolio) | Trading portfolio dashboard: positions, live P&L, allocation breakdown and a trade ticket that blends average cost. | Vue 3 · Vite |
+| [3D-Neon-Lightbulb](https://github.com/antonocik/3D-Neon-Lightbulb) | Interactive neon bulb with refractive glass, a swept filament coil and real bloom post-processing. | Three.js · WebGL |
+
+## Live demos
+
+Most of these run straight in the browser, no install:
+
+- [AI Content Generator](https://antonocik.github.io/ai-content-generator/) — content studio UI
+- [StoryReel Studio](https://antonocik.github.io/storyreel-studio/) — story-video pipeline
+- [Lumora Studio](https://antonocik.github.io/lumora-studio/) — browser film studio
+- [Social Video Agent](https://antonocik.github.io/social-video-agent/) — short-video agent dashboard
+- [NUSA](https://antonocik.github.io/NUSA/) — architecture studio site, written from scratch
+- [Marbel AI](https://antonocik.github.io/MarbelAI/) — AI chat workspace
+
+## Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,ts,js,php,go,react,vue,nextjs,nodejs,nestjs,tailwind,postgres,mysql,mongo,docker,githubactions,aws,linux&theme=dark&perline=18" alt="Python, TypeScript, JavaScript, PHP, Go, React, Vue, Next.js, Node.js, NestJS, Tailwind, PostgreSQL, MySQL, MongoDB, Docker, GitHub Actions, AWS, Linux" />
+</p>
+
+## GitHub
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=antonocik&show_icons=true&theme=tokyonight&hide_border=true&hide_title=true" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=antonocik&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" alt="Most used languages" />
+</p>
+
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/snake.svg" />
+    <img alt="Contribution graph" src="assets/snake.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="left">
+  <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="Contribution history as a 3D city" width="100%" />
+</p>
+
+## Contact
+
+Open to freelance and full-time work on developer tooling, automation and internal systems.
+
+- Email — [antonocik1@gmail.com](mailto:antonocik1@gmail.com)
+- Projects — [github.com/antonocik?tab=repositories](https://github.com/antonocik?tab=repositories)
