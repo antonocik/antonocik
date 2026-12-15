@@ -26,17 +26,19 @@ If you want reading material: [sumber-belajar-developer](https://github.com/anto
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
+| [NebulaAI](https://github.com/antonocik/NebulaAI) | Creative studio in the browser: streaming chat, image generation, WebM video clips and a gallery on one canvas. No account, no build step. | JavaScript |
 | [ai-content-generator](https://github.com/antonocik/ai-content-generator) | Content API and web UI for blog posts, captions, emails and ad copy. Provider-agnostic, works offline with no API key. | Python · FastAPI |
 | [storyreel-studio](https://github.com/antonocik/storyreel-studio) | Turns a story idea into a finished video: LLM script, AI art, narration, subtitles, ffmpeg assembly. | Python · FastAPI · ffmpeg |
 | [lumora-studio](https://github.com/antonocik/lumora-studio) | Browser film studio. One brief becomes a six-scene storyboard, captions, archive visuals and a WebM export — no login, no API key. | TypeScript · Vite |
+| [autotube](https://github.com/antonocik/autotube) | CLI and web orchestrator for YouTube production: trend research, strategy, copywriting, script humanizing, video render, then scheduled publishing. | Python · FastAPI |
 | [SIMRS](https://github.com/antonocik/SIMRS) | Hospital management system: registration, medical records, pharmacy, billing and a queue display, with per-module permissions and an audit log. | PHP · MySQL · AdminLTE |
+| [db_erp_sap](https://github.com/antonocik/db_erp_sap) | Inventory ERP: products, suppliers, purchase and sales orders, stock, payments and financial reports. Stock and cash changes run inside database transactions. | PHP · MySQL · Bootstrap 5 |
 | [MacFolio](https://github.com/antonocik/MacFolio) | Trading portfolio dashboard: positions, live P&L, allocation breakdown and a trade ticket that blends average cost. | Vue 3 · Vite |
 | [3D-Neon-Lightbulb](https://github.com/antonocik/3D-Neon-Lightbulb) | Interactive neon bulb with refractive glass, a swept filament coil and real bloom post-processing. | Three.js · WebGL |
-| [binpeek](https://github.com/antonocik/binpeek) | Dependency-free Rust CLI that reads the structure of a binary: ELF/PE headers, printable strings and per-section entropy. | Rust |
 
 ### Command-line tools (Rust)
 
-Six small tools with no third-party dependencies, each with tests and a README that
+Seven small tools with no third-party dependencies, each with tests and a README that
 states what it does not do:
 
 | Tool | What it does |
@@ -53,12 +55,15 @@ states what it does not do:
 
 Most of these run straight in the browser, no install:
 
+- [Nebula AI](https://antonocik.github.io/NebulaAI/) — creative studio: chat, images and video clips
 - [AI Content Generator](https://antonocik.github.io/ai-content-generator/) — content studio UI
 - [StoryReel Studio](https://antonocik.github.io/storyreel-studio/) — story-video pipeline
 - [Lumora Studio](https://antonocik.github.io/lumora-studio/) — browser film studio
+- [AutoTube](https://antonocik.github.io/autotube/) — YouTube pipeline orchestrator
+- [Creator OS](https://antonocik.github.io/creator-os/) — site produced by the content pipeline
 - [Social Video Agent](https://antonocik.github.io/social-video-agent/) — short-video agent dashboard
+- [Marbel AI](https://antonocik.github.io/MarbelAIv2/) — AI chat workspace
 - [NUSA](https://antonocik.github.io/NUSA/) — architecture studio site, written from scratch
-- [Marbel AI](https://antonocik.github.io/MarbelAI/) — AI chat workspace
 
 Smaller experiments that also run in the browser:
 
@@ -66,6 +71,8 @@ Smaller experiments that also run in the browser:
 - [TensorFlow.js Image Detector](https://antonocik.github.io/tfjs-image-detector/) — image classification and object detection, no upload
 - [TV Word](https://antonocik.github.io/tv-word-online/) — public IPTV channel browser
 - [BrainMetrics](https://antonocik.github.io/brainmetrics-iq-test/) — psychometric quiz with a score report
+- [Gerabah Prayogi](https://antonocik.github.io/gerabah-prayogi/) — clay-craft studio site
+- [LuxuryDrive](https://antonocik.github.io/luxurydrive-rental/) — premium car rental landing page
 
 ## Stack
 
