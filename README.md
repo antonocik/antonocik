@@ -20,6 +20,8 @@ jalan sendiri.
 - **Sistem internal** — aplikasi ERP, rumah sakit, absensi, dan intranet di atas PHP/MySQL dengan AdminLTE.
 - **Front-end** — Vue, React, dan Three.js kalau proyeknya memang butuh lebih dari template.
 
+Kalau butuh bahan belajar: [sumber-belajar-developer](https://github.com/antonocik/sumber-belajar-developer).
+
 ## Proyek pilihan
 
 | Proyek | Isinya | Teknologi |
