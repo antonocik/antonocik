@@ -33,6 +33,20 @@ If you want reading material: [sumber-belajar-developer](https://github.com/anto
 | [3D-Neon-Lightbulb](https://github.com/antonocik/3D-Neon-Lightbulb) | Interactive neon bulb with refractive glass, a swept filament coil and real bloom post-processing. | Three.js · WebGL |
 | [binpeek](https://github.com/antonocik/binpeek) | Dependency-free Rust CLI that reads the structure of a binary: ELF/PE headers, printable strings and per-section entropy. | Rust |
 
+### Command-line tools (Rust)
+
+Six small tools with no third-party dependencies, each with tests and a README that
+states what it does not do:
+
+| Tool | What it does |
+| :--- | :--- |
+| [binpeek](https://github.com/antonocik/binpeek) | Read a binary's structure: ELF/PE headers, strings, per-section entropy. |
+| [filetype](https://github.com/antonocik/filetype) | Guess a file's format from its magic number, including RIFF, MP4 and PE subtypes. |
+| [hexview](https://github.com/antonocik/hexview) | Hex dump, search by text or hex, byte-level diff of two files. |
+| [pcap-peek](https://github.com/antonocik/pcap-peek) | Read pcap captures: Ethernet, IP, TCP/UDP, protocol summary, JSON output. |
+| [portscan](https://github.com/antonocik/portscan) | TCP connect scanner with timeouts, a worker pool and JSON output. |
+| [pemkit](https://github.com/antonocik/pemkit) | Read PEM and X.509 certificates, SHA-256 fingerprints, DER to PEM. |
+
 ## Live demos
 
 Most of these run straight in the browser, no install:
@@ -54,7 +68,7 @@ Smaller experiments that also run in the browser:
 ## Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,php,go,react,vue,nextjs,nodejs,nestjs,tailwind,postgres,mysql,mongo,docker,githubactions,aws,linux&theme=dark&perline=18" alt="Python, TypeScript, JavaScript, PHP, Go, React, Vue, Next.js, Node.js, NestJS, Tailwind, PostgreSQL, MySQL, MongoDB, Docker, GitHub Actions, AWS, Linux" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,php,go,rust,react,vue,nextjs,nodejs,nestjs,tailwind,postgres,mysql,mongo,docker,githubactions,aws,linux&theme=dark&perline=18" alt="Python, TypeScript, JavaScript, PHP, Go, Rust, React, Vue, Next.js, Node.js, NestJS, Tailwind, PostgreSQL, MySQL, MongoDB, Docker, GitHub Actions, AWS, Linux" />
 </p>
 
 ## GitHub

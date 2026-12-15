@@ -34,6 +34,20 @@ Kalau butuh bahan belajar: [sumber-belajar-developer](https://github.com/antonoc
 | [3D-Neon-Lightbulb](https://github.com/antonocik/3D-Neon-Lightbulb) | Lampu neon interaktif di browser: kaca refraktif, filamen spiral, dan bloom post-processing sungguhan. | Three.js · WebGL |
 | [binpeek](https://github.com/antonocik/binpeek) | CLI Rust tanpa dependensi untuk membaca struktur binary: header ELF/PE, string yang bisa dibaca, dan entropi per section. | Rust |
 
+### Perkakas CLI (Rust)
+
+Enam alat kecil tanpa dependensi pihak ketiga, masing-masing dengan test dan README
+yang menyebutkan batasannya:
+
+| Alat | Kegunaan |
+| :--- | :--- |
+| [binpeek](https://github.com/antonocik/binpeek) | Baca struktur binary: header ELF/PE, string, entropi per section. |
+| [filetype](https://github.com/antonocik/filetype) | Tebak format file dari magic number, termasuk subtipe RIFF, MP4, dan PE. |
+| [hexview](https://github.com/antonocik/hexview) | Hex dump, cari pola teks atau hex, diff dua file per byte. |
+| [pcap-peek](https://github.com/antonocik/pcap-peek) | Baca capture pcap: Ethernet, IP, TCP/UDP, ringkasan protokol, output JSON. |
+| [portscan](https://github.com/antonocik/portscan) | Pemindai port TCP dengan timeout, worker pool, dan output JSON. |
+| [pemkit](https://github.com/antonocik/pemkit) | Baca PEM dan sertifikat X.509, fingerprint SHA-256, DER ke PEM. |
+
 ## Demo langsung
 
 Sebagian besar bisa dicoba langsung di browser, tanpa instalasi:
@@ -55,7 +69,7 @@ Eksperimen kecil yang juga jalan di browser:
 ## Teknologi
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,php,go,react,vue,nextjs,nodejs,nestjs,tailwind,postgres,mysql,mongo,docker,githubactions,aws,linux&theme=dark&perline=18" alt="Python, TypeScript, JavaScript, PHP, Go, React, Vue, Next.js, Node.js, NestJS, Tailwind, PostgreSQL, MySQL, MongoDB, Docker, GitHub Actions, AWS, Linux" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,php,go,rust,react,vue,nextjs,nodejs,nestjs,tailwind,postgres,mysql,mongo,docker,githubactions,aws,linux&theme=dark&perline=18" alt="Python, TypeScript, JavaScript, PHP, Go, Rust, React, Vue, Next.js, Node.js, NestJS, Tailwind, PostgreSQL, MySQL, MongoDB, Docker, GitHub Actions, AWS, Linux" />
 </p>
 
 ## GitHub
