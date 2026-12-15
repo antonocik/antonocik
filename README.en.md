@@ -19,6 +19,8 @@ take a slow manual job and turn it into a pipeline that runs itself.
 - **Internal systems** — ERP, hospital, attendance and intranet apps, built on PHP/MySQL with AdminLTE.
 - **Front-end craft** — Vue, React and Three.js when a project deserves more than a template.
 
+If you want reading material: [sumber-belajar-developer](https://github.com/antonocik/sumber-belajar-developer).
+
 ## Selected work
 
 | Project | What it does | Stack |
