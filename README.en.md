@@ -26,17 +26,19 @@ If you want reading material: [sumber-belajar-developer](https://github.com/anto
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
+| [NebulaAI](https://github.com/antonocik/NebulaAI) | Creative studio in the browser: streaming chat, image generation, WebM video clips and a gallery on one canvas. No account, no build step. | JavaScript |
 | [ai-content-generator](https://github.com/antonocik/ai-content-generator) | Content API and web UI for blog posts, captions, emails and ad copy. Provider-agnostic, works offline with no API key. | Python · FastAPI |
 | [storyreel-studio](https://github.com/antonocik/storyreel-studio) | Turns a story idea into a finished video: LLM script, AI art, narration, subtitles, ffmpeg assembly. | Python · FastAPI · ffmpeg |
 | [lumora-studio](https://github.com/antonocik/lumora-studio) | Browser film studio. One brief becomes a six-scene storyboard, captions, archive visuals and a WebM export — no login, no API key. | TypeScript · Vite |
+| [autotube](https://github.com/antonocik/autotube) | CLI and web orchestrator for YouTube production: trend research, strategy, copywriting, script humanizing, video render, then scheduled publishing. | Python · FastAPI |
 | [SIMRS](https://github.com/antonocik/SIMRS) | Hospital management system: registration, medical records, pharmacy, billing and a queue display, with per-module permissions and an audit log. | PHP · MySQL · AdminLTE |
+| [db_erp_sap](https://github.com/antonocik/db_erp_sap) | Inventory ERP: products, suppliers, purchase and sales orders, stock, payments and financial reports. Stock and cash changes run inside database transactions. | PHP · MySQL · Bootstrap 5 |
 | [MacFolio](https://github.com/antonocik/MacFolio) | Trading portfolio dashboard: positions, live P&L, allocation breakdown and a trade ticket that blends average cost. | Vue 3 · Vite |
 | [3D-Neon-Lightbulb](https://github.com/antonocik/3D-Neon-Lightbulb) | Interactive neon bulb with refractive glass, a swept filament coil and real bloom post-processing. | Three.js · WebGL |
-| [binpeek](https://github.com/antonocik/binpeek) | Dependency-free Rust CLI that reads the structure of a binary: ELF/PE headers, printable strings and per-section entropy. | Rust |
 
 ### Command-line tools (Rust)
 
-Six small tools with no third-party dependencies, each with tests and a README that
+Seven small tools with no third-party dependencies, each with tests and a README that
 states what it does not do:
 
 | Tool | What it does |
@@ -49,16 +51,46 @@ states what it does not do:
 | [pemkit](https://github.com/antonocik/pemkit) | Read PEM and X.509 certificates, SHA-256 fingerprints, DER to PEM. |
 | [repoaudit](https://github.com/antonocik/repoaudit) | Audit a GitHub profile like a portfolio: empty repos, missing metadata, and a score you can embed in your README. |
 
+## More repositories
+
+**Internal systems**
+
+- [FacePresence](https://github.com/antonocik/FacePresence) — employee attendance with face recognition (face-api.js) on PHP and MySQL, plus a cross-platform installer.
+- [AplikasiAttendence](https://github.com/antonocik/AplikasiAttendence) — attendance app with an AdminLTE 4 dashboard, login sessions, monthly recap and CSV export.
+- [companyportal](https://github.com/antonocik/companyportal) — internal portal in React, Vite and TypeScript: announcements, directory, leave and helpdesk.
+- [toko](https://github.com/antonocik/toko) — point-of-sale and inventory for a building-materials store: fast sales entry, receipts, A4 invoices, reports and CSV export.
+
+**Content pipelines**
+
+- [creator-os](https://github.com/antonocik/creator-os) — one agent that links five tools into a content pipeline: trend research, copy, humanizing, video, publishing, then analytics.
+- [social-video-agent](https://github.com/antonocik/social-video-agent) — writes a script, renders a 1080×1920 video with narration, then uploads to Shorts, TikTok and Reels.
+- [sosmed-agent](https://github.com/antonocik/sosmed-agent) — local agent for social content: trend research, strategy, captions, humanizing, vertical video and scheduling through Postiz.
+
+**Front-end and visual**
+
+- [MarbelAIv2](https://github.com/antonocik/MarbelAIv2) — free AI workspace: chat, image generation and video illustration, no account.
+- [NUSA](https://github.com/antonocik/NUSA) — site for a fictional architecture studio, written from scratch with no stock photos.
+- [AIInfluencerBuilder](https://github.com/antonocik/AIInfluencerBuilder) — single page that builds an AI influencer identity plus three ready-to-use visual prompt packs.
+
+**Operating systems and graphics**
+
+- [nusantara-os](https://github.com/antonocik/nusantara-os) — Arch-based Linux distro in the spirit of Garuda: KDE Plasma, BTRFS with Snapper and gaming tuning.
+- [rushos](https://github.com/antonocik/rushos) — bootable Debian trixie image with `rush-sh` as the login shell.
+- [build-your-own-3d-renderer](https://github.com/antonocik/build-your-own-3d-renderer) — OpenHands skill for writing a 3D renderer from scratch, no OpenGL or three.js.
+
 ## Live demos
 
 Most of these run straight in the browser, no install:
 
+- [Nebula AI](https://antonocik.github.io/NebulaAI/) — creative studio: chat, images and video clips
 - [AI Content Generator](https://antonocik.github.io/ai-content-generator/) — content studio UI
 - [StoryReel Studio](https://antonocik.github.io/storyreel-studio/) — story-video pipeline
 - [Lumora Studio](https://antonocik.github.io/lumora-studio/) — browser film studio
+- [AutoTube](https://antonocik.github.io/autotube/) — YouTube pipeline orchestrator
+- [Creator OS](https://antonocik.github.io/creator-os/) — site produced by the content pipeline
 - [Social Video Agent](https://antonocik.github.io/social-video-agent/) — short-video agent dashboard
+- [Marbel AI](https://antonocik.github.io/MarbelAIv2/) — AI chat workspace
 - [NUSA](https://antonocik.github.io/NUSA/) — architecture studio site, written from scratch
-- [Marbel AI](https://antonocik.github.io/MarbelAI/) — AI chat workspace
 
 Smaller experiments that also run in the browser:
 
@@ -66,6 +98,8 @@ Smaller experiments that also run in the browser:
 - [TensorFlow.js Image Detector](https://antonocik.github.io/tfjs-image-detector/) — image classification and object detection, no upload
 - [TV Word](https://antonocik.github.io/tv-word-online/) — public IPTV channel browser
 - [BrainMetrics](https://antonocik.github.io/brainmetrics-iq-test/) — psychometric quiz with a score report
+- [Gerabah Prayogi](https://antonocik.github.io/gerabah-prayogi/) — clay-craft studio site
+- [LuxuryDrive](https://antonocik.github.io/luxurydrive-rental/) — premium car rental landing page
 
 ## Stack
 

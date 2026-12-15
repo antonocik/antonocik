@@ -27,17 +27,19 @@ Kalau butuh bahan belajar: [sumber-belajar-developer](https://github.com/antonoc
 
 | Proyek | Isinya | Teknologi |
 | :--- | :--- | :--- |
+| [NebulaAI](https://github.com/antonocik/NebulaAI) | Studio kreatif di browser: chat streaming, pembuatan gambar, klip video WebM, dan galeri dalam satu kanvas. Tanpa akun dan tanpa build step. | JavaScript |
 | [ai-content-generator](https://github.com/antonocik/ai-content-generator) | API dan UI web untuk artikel blog, caption, email, dan copy iklan. Bisa jalan offline tanpa API key. | Python · FastAPI |
 | [storyreel-studio](https://github.com/antonocik/storyreel-studio) | Mengubah ide cerita menjadi video jadi: naskah LLM, ilustrasi AI, narasi, subtitle, lalu dirakit dengan ffmpeg. | Python · FastAPI · ffmpeg |
 | [lumora-studio](https://github.com/antonocik/lumora-studio) | Studio film di browser. Satu brief menjadi storyboard enam adegan, caption, visual arsip, dan ekspor WebM — tanpa login dan tanpa API key. | TypeScript · Vite |
+| [autotube](https://github.com/antonocik/autotube) | Orkestrator CLI dan web untuk produksi YouTube: riset tren, strategi, copywriting, humanisasi naskah, render video, lalu publikasi terjadwal. | Python · FastAPI |
 | [SIMRS](https://github.com/antonocik/SIMRS) | Sistem informasi manajemen rumah sakit: registrasi, rekam medis, farmasi, billing, dan layar antrian, lengkap dengan hak akses per modul dan log aktivitas. | PHP · MySQL · AdminLTE |
+| [db_erp_sap](https://github.com/antonocik/db_erp_sap) | ERP persediaan: produk, supplier, purchase order, sales order, stok, pembayaran, dan laporan keuangan. Perubahan stok dan kas dibungkus transaksi database. | PHP · MySQL · Bootstrap 5 |
 | [MacFolio](https://github.com/antonocik/MacFolio) | Dashboard portofolio trading: posisi, P&L berjalan, rincian alokasi, dan tiket transaksi yang menghitung harga rata-rata. | Vue 3 · Vite |
 | [3D-Neon-Lightbulb](https://github.com/antonocik/3D-Neon-Lightbulb) | Lampu neon interaktif di browser: kaca refraktif, filamen spiral, dan bloom post-processing sungguhan. | Three.js · WebGL |
-| [binpeek](https://github.com/antonocik/binpeek) | CLI Rust tanpa dependensi untuk membaca struktur binary: header ELF/PE, string yang bisa dibaca, dan entropi per section. | Rust |
 
 ### Perkakas CLI (Rust)
 
-Enam alat kecil tanpa dependensi pihak ketiga, masing-masing dengan test dan README
+Tujuh alat kecil tanpa dependensi pihak ketiga, masing-masing dengan test dan README
 yang menyebutkan batasannya:
 
 | Alat | Kegunaan |
@@ -50,16 +52,46 @@ yang menyebutkan batasannya:
 | [pemkit](https://github.com/antonocik/pemkit) | Baca PEM dan sertifikat X.509, fingerprint SHA-256, DER ke PEM. |
 | [repoaudit](https://github.com/antonocik/repoaudit) | Nilai profil GitHub seperti portofolio: repo kosong, metadata hilang, dan skor yang bisa dipasang di README. |
 
+## Repo lainnya
+
+**Sistem internal**
+
+- [FacePresence](https://github.com/antonocik/FacePresence) — absensi karyawan dengan pengenalan wajah (face-api.js) di atas PHP dan MySQL, plus installer lintas platform.
+- [AplikasiAttendence](https://github.com/antonocik/AplikasiAttendence) — absensi dengan dashboard AdminLTE 4, sesi login, rekap bulanan, dan ekspor CSV.
+- [companyportal](https://github.com/antonocik/companyportal) — portal internal React, Vite, dan TypeScript: pengumuman, direktori, cuti, dan helpdesk.
+- [toko](https://github.com/antonocik/toko) — POS dan inventaris untuk toko bahan bangunan: entri penjualan cepat, struk, faktur A4, laporan, dan ekspor CSV.
+
+**Pipeline konten**
+
+- [creator-os](https://github.com/antonocik/creator-os) — satu agent yang menyambungkan lima tool jadi pipeline konten: riset tren, copy, humanisasi, video, publikasi, lalu analytics.
+- [social-video-agent](https://github.com/antonocik/social-video-agent) — menulis naskah, merender video 1080×1920 dengan narasi, lalu mengunggah ke Shorts, TikTok, dan Reels.
+- [sosmed-agent](https://github.com/antonocik/sosmed-agent) — agent lokal untuk konten media sosial: riset tren, strategi, caption, humanisasi, video vertikal, dan jadwal lewat Postiz.
+
+**Front-end dan visual**
+
+- [MarbelAIv2](https://github.com/antonocik/MarbelAIv2) — ruang kerja AI gratis: chat, pembuatan gambar, dan ilustrasi video, tanpa akun.
+- [NUSA](https://github.com/antonocik/NUSA) — situs studio arsitektur fiktif, ditulis dari nol tanpa foto stok.
+- [AIInfluencerBuilder](https://github.com/antonocik/AIInfluencerBuilder) — halaman tunggal untuk membangun identitas AI influencer plus tiga paket prompt visual.
+
+**Sistem operasi dan grafis**
+
+- [nusantara-os](https://github.com/antonocik/nusantara-os) — distro Linux berbasis Arch ala Garuda: KDE Plasma, BTRFS dengan Snapper, dan tuning gaming.
+- [rushos](https://github.com/antonocik/rushos) — Debian trixie yang bisa di-boot dengan `rush-sh` sebagai shell login.
+- [build-your-own-3d-renderer](https://github.com/antonocik/build-your-own-3d-renderer) — skill OpenHands untuk menulis 3D renderer dari nol, tanpa OpenGL atau three.js.
+
 ## Demo langsung
 
 Sebagian besar bisa dicoba langsung di browser, tanpa instalasi:
 
+- [Nebula AI](https://antonocik.github.io/NebulaAI/) — studio kreatif: chat, gambar, dan klip video
 - [AI Content Generator](https://antonocik.github.io/ai-content-generator/) — UI studio konten
 - [StoryReel Studio](https://antonocik.github.io/storyreel-studio/) — pipeline video cerita
 - [Lumora Studio](https://antonocik.github.io/lumora-studio/) — studio film di browser
+- [AutoTube](https://antonocik.github.io/autotube/) — orkestrator pipeline YouTube
+- [Creator OS](https://antonocik.github.io/creator-os/) — situs hasil pipeline konten
 - [Social Video Agent](https://antonocik.github.io/social-video-agent/) — dashboard agent video pendek
+- [Marbel AI](https://antonocik.github.io/MarbelAIv2/) — ruang kerja chat AI
 - [NUSA](https://antonocik.github.io/NUSA/) — situs studio arsitektur, ditulis dari nol
-- [Marbel AI](https://antonocik.github.io/MarbelAI/) — ruang kerja chat AI
 
 Eksperimen kecil yang juga jalan di browser:
 
@@ -67,6 +99,8 @@ Eksperimen kecil yang juga jalan di browser:
 - [TensorFlow.js Image Detector](https://antonocik.github.io/tfjs-image-detector/) — klasifikasi gambar dan deteksi objek, tanpa upload
 - [TV Word](https://antonocik.github.io/tv-word-online/) — browser channel IPTV publik
 - [BrainMetrics](https://antonocik.github.io/brainmetrics-iq-test/) — kuis psikometri dengan laporan skor
+- [Gerabah Prayogi](https://antonocik.github.io/gerabah-prayogi/) — situs studio kerajinan tanah liat
+- [LuxuryDrive](https://antonocik.github.io/luxurydrive-rental/) — landing sewa mobil premium
 
 ## Teknologi
 
