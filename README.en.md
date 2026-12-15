@@ -31,6 +31,7 @@ If you want reading material: [sumber-belajar-developer](https://github.com/anto
 | [SIMRS](https://github.com/antonocik/SIMRS) | Hospital management system: registration, medical records, pharmacy, billing and a queue display, with per-module permissions and an audit log. | PHP · MySQL · AdminLTE |
 | [MacFolio](https://github.com/antonocik/MacFolio) | Trading portfolio dashboard: positions, live P&L, allocation breakdown and a trade ticket that blends average cost. | Vue 3 · Vite |
 | [3D-Neon-Lightbulb](https://github.com/antonocik/3D-Neon-Lightbulb) | Interactive neon bulb with refractive glass, a swept filament coil and real bloom post-processing. | Three.js · WebGL |
+| [binpeek](https://github.com/antonocik/binpeek) | Dependency-free Rust CLI that reads the structure of a binary: ELF/PE headers, printable strings and per-section entropy. | Rust |
 
 ## Live demos
 

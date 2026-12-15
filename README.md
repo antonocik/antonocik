@@ -32,6 +32,7 @@ Kalau butuh bahan belajar: [sumber-belajar-developer](https://github.com/antonoc
 | [SIMRS](https://github.com/antonocik/SIMRS) | Sistem informasi manajemen rumah sakit: registrasi, rekam medis, farmasi, billing, dan layar antrian, lengkap dengan hak akses per modul dan log aktivitas. | PHP · MySQL · AdminLTE |
 | [MacFolio](https://github.com/antonocik/MacFolio) | Dashboard portofolio trading: posisi, P&L berjalan, rincian alokasi, dan tiket transaksi yang menghitung harga rata-rata. | Vue 3 · Vite |
 | [3D-Neon-Lightbulb](https://github.com/antonocik/3D-Neon-Lightbulb) | Lampu neon interaktif di browser: kaca refraktif, filamen spiral, dan bloom post-processing sungguhan. | Three.js · WebGL |
+| [binpeek](https://github.com/antonocik/binpeek) | CLI Rust tanpa dependensi untuk membaca struktur binary: header ELF/PE, string yang bisa dibaca, dan entropi per section. | Rust |
 
 ## Demo langsung
 
