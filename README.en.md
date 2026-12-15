@@ -51,6 +51,33 @@ states what it does not do:
 | [pemkit](https://github.com/antonocik/pemkit) | Read PEM and X.509 certificates, SHA-256 fingerprints, DER to PEM. |
 | [repoaudit](https://github.com/antonocik/repoaudit) | Audit a GitHub profile like a portfolio: empty repos, missing metadata, and a score you can embed in your README. |
 
+## More repositories
+
+**Internal systems**
+
+- [FacePresence](https://github.com/antonocik/FacePresence) — employee attendance with face recognition (face-api.js) on PHP and MySQL, plus a cross-platform installer.
+- [AplikasiAttendence](https://github.com/antonocik/AplikasiAttendence) — attendance app with an AdminLTE 4 dashboard, login sessions, monthly recap and CSV export.
+- [companyportal](https://github.com/antonocik/companyportal) — internal portal in React, Vite and TypeScript: announcements, directory, leave and helpdesk.
+- [toko](https://github.com/antonocik/toko) — point-of-sale and inventory for a building-materials store: fast sales entry, receipts, A4 invoices, reports and CSV export.
+
+**Content pipelines**
+
+- [creator-os](https://github.com/antonocik/creator-os) — one agent that links five tools into a content pipeline: trend research, copy, humanizing, video, publishing, then analytics.
+- [social-video-agent](https://github.com/antonocik/social-video-agent) — writes a script, renders a 1080×1920 video with narration, then uploads to Shorts, TikTok and Reels.
+- [sosmed-agent](https://github.com/antonocik/sosmed-agent) — local agent for social content: trend research, strategy, captions, humanizing, vertical video and scheduling through Postiz.
+
+**Front-end and visual**
+
+- [MarbelAIv2](https://github.com/antonocik/MarbelAIv2) — free AI workspace: chat, image generation and video illustration, no account.
+- [NUSA](https://github.com/antonocik/NUSA) — site for a fictional architecture studio, written from scratch with no stock photos.
+- [AIInfluencerBuilder](https://github.com/antonocik/AIInfluencerBuilder) — single page that builds an AI influencer identity plus three ready-to-use visual prompt packs.
+
+**Operating systems and graphics**
+
+- [nusantara-os](https://github.com/antonocik/nusantara-os) — Arch-based Linux distro in the spirit of Garuda: KDE Plasma, BTRFS with Snapper and gaming tuning.
+- [rushos](https://github.com/antonocik/rushos) — bootable Debian trixie image with `rush-sh` as the login shell.
+- [build-your-own-3d-renderer](https://github.com/antonocik/build-your-own-3d-renderer) — OpenHands skill for writing a 3D renderer from scratch, no OpenGL or three.js.
+
 ## Live demos
 
 Most of these run straight in the browser, no install:

@@ -52,6 +52,33 @@ yang menyebutkan batasannya:
 | [pemkit](https://github.com/antonocik/pemkit) | Baca PEM dan sertifikat X.509, fingerprint SHA-256, DER ke PEM. |
 | [repoaudit](https://github.com/antonocik/repoaudit) | Nilai profil GitHub seperti portofolio: repo kosong, metadata hilang, dan skor yang bisa dipasang di README. |
 
+## Repo lainnya
+
+**Sistem internal**
+
+- [FacePresence](https://github.com/antonocik/FacePresence) — absensi karyawan dengan pengenalan wajah (face-api.js) di atas PHP dan MySQL, plus installer lintas platform.
+- [AplikasiAttendence](https://github.com/antonocik/AplikasiAttendence) — absensi dengan dashboard AdminLTE 4, sesi login, rekap bulanan, dan ekspor CSV.
+- [companyportal](https://github.com/antonocik/companyportal) — portal internal React, Vite, dan TypeScript: pengumuman, direktori, cuti, dan helpdesk.
+- [toko](https://github.com/antonocik/toko) — POS dan inventaris untuk toko bahan bangunan: entri penjualan cepat, struk, faktur A4, laporan, dan ekspor CSV.
+
+**Pipeline konten**
+
+- [creator-os](https://github.com/antonocik/creator-os) — satu agent yang menyambungkan lima tool jadi pipeline konten: riset tren, copy, humanisasi, video, publikasi, lalu analytics.
+- [social-video-agent](https://github.com/antonocik/social-video-agent) — menulis naskah, merender video 1080×1920 dengan narasi, lalu mengunggah ke Shorts, TikTok, dan Reels.
+- [sosmed-agent](https://github.com/antonocik/sosmed-agent) — agent lokal untuk konten media sosial: riset tren, strategi, caption, humanisasi, video vertikal, dan jadwal lewat Postiz.
+
+**Front-end dan visual**
+
+- [MarbelAIv2](https://github.com/antonocik/MarbelAIv2) — ruang kerja AI gratis: chat, pembuatan gambar, dan ilustrasi video, tanpa akun.
+- [NUSA](https://github.com/antonocik/NUSA) — situs studio arsitektur fiktif, ditulis dari nol tanpa foto stok.
+- [AIInfluencerBuilder](https://github.com/antonocik/AIInfluencerBuilder) — halaman tunggal untuk membangun identitas AI influencer plus tiga paket prompt visual.
+
+**Sistem operasi dan grafis**
+
+- [nusantara-os](https://github.com/antonocik/nusantara-os) — distro Linux berbasis Arch ala Garuda: KDE Plasma, BTRFS dengan Snapper, dan tuning gaming.
+- [rushos](https://github.com/antonocik/rushos) — Debian trixie yang bisa di-boot dengan `rush-sh` sebagai shell login.
+- [build-your-own-3d-renderer](https://github.com/antonocik/build-your-own-3d-renderer) — skill OpenHands untuk menulis 3D renderer dari nol, tanpa OpenGL atau three.js.
+
 ## Demo langsung
 
 Sebagian besar bisa dicoba langsung di browser, tanpa instalasi:
