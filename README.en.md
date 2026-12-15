@@ -6,6 +6,7 @@ I build AI content pipelines, internal systems and web apps.
 
 <a href="mailto:antonocik1@gmail.com"><img src="https://img.shields.io/badge/Email-antonocik1%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/antonocik?tab=repositories"><img src="https://img.shields.io/badge/Repositories-all%20projects-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
+<a href="https://github.com/antonocik/repoaudit"><img src="./profile-score.svg" alt="repoaudit profile score" /></a>
 
 </div>
 
@@ -46,6 +47,7 @@ states what it does not do:
 | [pcap-peek](https://github.com/antonocik/pcap-peek) | Read pcap captures: Ethernet, IP, TCP/UDP, protocol summary, JSON output. |
 | [portscan](https://github.com/antonocik/portscan) | TCP connect scanner with timeouts, a worker pool and JSON output. |
 | [pemkit](https://github.com/antonocik/pemkit) | Read PEM and X.509 certificates, SHA-256 fingerprints, DER to PEM. |
+| [repoaudit](https://github.com/antonocik/repoaudit) | Audit a GitHub profile like a portfolio: empty repos, missing metadata, and a score you can embed in your README. |
 
 ## Live demos
 

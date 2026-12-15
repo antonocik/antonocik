@@ -6,6 +6,7 @@ Saya membangun pipeline konten AI, sistem internal, dan aplikasi web.
 
 <a href="mailto:antonocik1@gmail.com"><img src="https://img.shields.io/badge/Email-antonocik1%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/antonocik?tab=repositories"><img src="https://img.shields.io/badge/Repositori-semua%20proyek-181717?style=flat-square&logo=github&logoColor=white" alt="Repositori" /></a>
+<a href="https://github.com/antonocik/repoaudit"><img src="./profile-score.svg" alt="repoaudit profile score" /></a>
 
 </div>
 
@@ -47,6 +48,7 @@ yang menyebutkan batasannya:
 | [pcap-peek](https://github.com/antonocik/pcap-peek) | Baca capture pcap: Ethernet, IP, TCP/UDP, ringkasan protokol, output JSON. |
 | [portscan](https://github.com/antonocik/portscan) | Pemindai port TCP dengan timeout, worker pool, dan output JSON. |
 | [pemkit](https://github.com/antonocik/pemkit) | Baca PEM dan sertifikat X.509, fingerprint SHA-256, DER ke PEM. |
+| [repoaudit](https://github.com/antonocik/repoaudit) | Nilai profil GitHub seperti portofolio: repo kosong, metadata hilang, dan skor yang bisa dipasang di README. |
 
 ## Demo langsung
 
