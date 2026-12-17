@@ -26,6 +26,8 @@ If you want reading material: [sumber-belajar-developer](https://github.com/anto
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
+| [reselai](https://github.com/antonocik/reselai) | AI assistant for Shopee resellers: product research, listing generator, profit calculator, chat assistant and promo content. Every module works without an API key, and the static build runs serverless on GitHub Pages. | JavaScript · Python · FastAPI |
+| [ANAv](https://github.com/antonocik/ANAv) | Modular desktop antivirus for Windows: real-time protection, signature and ClamAV scanning, ransomware shield, network monitor, encrypted quarantine and a desktop UI. | Python · CustomTkinter · SQLite |
 | [NebulaAI](https://github.com/antonocik/NebulaAI) | Creative studio in the browser: streaming chat, image generation, WebM video clips and a gallery on one canvas. No account, no build step. | JavaScript |
 | [ai-content-generator](https://github.com/antonocik/ai-content-generator) | Content API and web UI for blog posts, captions, emails and ad copy. Provider-agnostic, works offline with no API key. | Python · FastAPI |
 | [storyreel-studio](https://github.com/antonocik/storyreel-studio) | Turns a story idea into a finished video: LLM script, AI art, narration, subtitles, ffmpeg assembly. | Python · FastAPI · ffmpeg |
@@ -38,7 +40,7 @@ If you want reading material: [sumber-belajar-developer](https://github.com/anto
 
 ### Command-line tools (Rust)
 
-Seven small tools with no third-party dependencies, each with tests and a README that
+Eight small tools with no third-party dependencies, each with tests and a README that
 states what it does not do:
 
 | Tool | What it does |
@@ -46,6 +48,7 @@ states what it does not do:
 | [binpeek](https://github.com/antonocik/binpeek) | Read a binary's structure: ELF/PE headers, strings, per-section entropy. |
 | [filetype](https://github.com/antonocik/filetype) | Guess a file's format from its magic number, including RIFF, MP4 and PE subtypes. |
 | [hexview](https://github.com/antonocik/hexview) | Hex dump, search by text or hex, byte-level diff of two files. |
+| [loovx](https://github.com/antonocik/loovx) | Read `.loov` virus-definition databases: decrypt, list entries and names, look values up, diff two revisions. The same repo carries `loovguard` (a signature scanner with an encrypted quarantine) and Vigil, a desktop antivirus console. |
 | [pcap-peek](https://github.com/antonocik/pcap-peek) | Read pcap captures: Ethernet, IP, TCP/UDP, protocol summary, JSON output. |
 | [portscan](https://github.com/antonocik/portscan) | TCP connect scanner with timeouts, a worker pool and JSON output. |
 | [pemkit](https://github.com/antonocik/pemkit) | Read PEM and X.509 certificates, SHA-256 fingerprints, DER to PEM. |
@@ -83,6 +86,8 @@ states what it does not do:
 Most of these run straight in the browser, no install:
 
 - [Nebula AI](https://antonocik.github.io/NebulaAI/) — creative studio: chat, images and video clips
+- [ReselAI](https://antonocik.github.io/reselai/) — Shopee reseller AI assistant: product research, listings, profit
+- [An AV](https://antonocik.github.io/ANAv/) — antivirus dashboard: protection status and release downloads
 - [AI Content Generator](https://antonocik.github.io/ai-content-generator/) — content studio UI
 - [StoryReel Studio](https://antonocik.github.io/storyreel-studio/) — story-video pipeline
 - [Lumora Studio](https://antonocik.github.io/lumora-studio/) — browser film studio

@@ -27,6 +27,8 @@ Kalau butuh bahan belajar: [sumber-belajar-developer](https://github.com/antonoc
 
 | Proyek | Isinya | Teknologi |
 | :--- | :--- | :--- |
+| [reselai](https://github.com/antonocik/reselai) | Asisten AI untuk reseller Shopee: riset produk, generator listing, kalkulator profit, asisten chat, dan konten promosi. Semua modul jalan tanpa API key, dan versi statisnya hidup di GitHub Pages tanpa server. | JavaScript · Python · FastAPI |
+| [ANAv](https://github.com/antonocik/ANAv) | Antivirus desktop modular untuk Windows: proteksi real-time, pemindaian signature dan ClamAV, ransomware shield, monitor jaringan, karantina terenkripsi, dan UI desktop. | Python · CustomTkinter · SQLite |
 | [NebulaAI](https://github.com/antonocik/NebulaAI) | Studio kreatif di browser: chat streaming, pembuatan gambar, klip video WebM, dan galeri dalam satu kanvas. Tanpa akun dan tanpa build step. | JavaScript |
 | [ai-content-generator](https://github.com/antonocik/ai-content-generator) | API dan UI web untuk artikel blog, caption, email, dan copy iklan. Bisa jalan offline tanpa API key. | Python · FastAPI |
 | [storyreel-studio](https://github.com/antonocik/storyreel-studio) | Mengubah ide cerita menjadi video jadi: naskah LLM, ilustrasi AI, narasi, subtitle, lalu dirakit dengan ffmpeg. | Python · FastAPI · ffmpeg |
@@ -39,7 +41,7 @@ Kalau butuh bahan belajar: [sumber-belajar-developer](https://github.com/antonoc
 
 ### Perkakas CLI (Rust)
 
-Tujuh alat kecil tanpa dependensi pihak ketiga, masing-masing dengan test dan README
+Delapan alat kecil tanpa dependensi pihak ketiga, masing-masing dengan test dan README
 yang menyebutkan batasannya:
 
 | Alat | Kegunaan |
@@ -47,6 +49,7 @@ yang menyebutkan batasannya:
 | [binpeek](https://github.com/antonocik/binpeek) | Baca struktur binary: header ELF/PE, string, entropi per section. |
 | [filetype](https://github.com/antonocik/filetype) | Tebak format file dari magic number, termasuk subtipe RIFF, MP4, dan PE. |
 | [hexview](https://github.com/antonocik/hexview) | Hex dump, cari pola teks atau hex, diff dua file per byte. |
+| [loovx](https://github.com/antonocik/loovx) | Baca database definisi virus `.loov`: dekripsi, daftar entri dan nama, lookup, diff dua revisi. Satu repo juga memuat `loovguard` (pemindai signature dengan karantina terenkripsi) dan Vigil, konsol antivirus desktop. |
 | [pcap-peek](https://github.com/antonocik/pcap-peek) | Baca capture pcap: Ethernet, IP, TCP/UDP, ringkasan protokol, output JSON. |
 | [portscan](https://github.com/antonocik/portscan) | Pemindai port TCP dengan timeout, worker pool, dan output JSON. |
 | [pemkit](https://github.com/antonocik/pemkit) | Baca PEM dan sertifikat X.509, fingerprint SHA-256, DER ke PEM. |
@@ -84,6 +87,8 @@ yang menyebutkan batasannya:
 Sebagian besar bisa dicoba langsung di browser, tanpa instalasi:
 
 - [Nebula AI](https://antonocik.github.io/NebulaAI/) — studio kreatif: chat, gambar, dan klip video
+- [ReselAI](https://antonocik.github.io/reselai/) — asisten AI reseller Shopee: riset produk, listing, profit
+- [An AV](https://antonocik.github.io/ANAv/) — dashboard antivirus: status proteksi dan unduhan rilis
 - [AI Content Generator](https://antonocik.github.io/ai-content-generator/) — UI studio konten
 - [StoryReel Studio](https://antonocik.github.io/storyreel-studio/) — pipeline video cerita
 - [Lumora Studio](https://antonocik.github.io/lumora-studio/) — studio film di browser
