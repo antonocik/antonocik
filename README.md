@@ -2,166 +2,165 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1d4ed8&height=200&section=header&text=Antono&fontSize=58&fontColor=ffffff&animation=fadeIn&desc=Full-stack%20developer%20%C2%B7%20Computational%20chemist%20%C2%B7%20Indonesia&descSize=16&descAlignY=64" width="100%" alt="Antono — full-stack developer" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1400&color=3B82F6&center=true&vCenter=true&width=820&lines=Mengubah+pekerjaan+manual+jadi+pipeline+yang+jalan+sendiri;Pipeline+konten+AI+%C2%B7+sistem+internal+%C2%B7+aplikasi+web;Python+%C2%B7+TypeScript+%C2%B7+PHP+%C2%B7+Rust" alt="Mengubah pekerjaan manual menjadi pipeline yang jalan sendiri" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1400&color=3B82F6&center=true&vCenter=true&width=820&lines=Turning+slow+manual+work+into+pipelines+that+run+themselves;AI+content+pipelines+%C2%B7+internal+systems+%C2%B7+web+apps;Python+%C2%B7+TypeScript+%C2%B7+PHP+%C2%B7+Rust" alt="Turning slow manual work into pipelines that run themselves" /></a>
 
-**Saya membangun pipeline konten AI, sistem internal, dan aplikasi web.**
+**I build AI content pipelines, internal systems and web apps.**
 
 <a href="mailto:antonocik1@gmail.com"><img src="https://img.shields.io/badge/Email-antonocik1%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://antonocik.github.io/antonocik/"><img src="https://img.shields.io/badge/Situs-antonocik.github.io-1d4ed8?style=flat-square&logo=githubpages&logoColor=white" alt="Situs" /></a>
-<a href="https://github.com/antonocik?tab=repositories"><img src="https://img.shields.io/badge/Repositori-semua%20proyek-181717?style=flat-square&logo=github&logoColor=white" alt="Repositori" /></a>
+<a href="https://antonocik.github.io/antonocik/"><img src="https://img.shields.io/badge/Site-antonocik.github.io-1d4ed8?style=flat-square&logo=githubpages&logoColor=white" alt="Site" /></a>
+<a href="https://github.com/antonocik?tab=repositories"><img src="https://img.shields.io/badge/Repositories-all%20projects-181717?style=flat-square&logo=github&logoColor=white" alt="Repositories" /></a>
 <a href="https://github.com/antonocik/repoaudit"><img src="./profile-score.svg" alt="repoaudit profile score" /></a>
 
-<img src="https://komarev.com/ghpvc/?username=antonocik&style=flat-square&color=1d4ed8&label=profil+dilihat" alt="Profil dilihat" />
-<img src="https://img.shields.io/badge/terbuka%20untuk-freelance%20%26%20full--time-22c55e?style=flat-square" alt="Terbuka untuk freelance dan full-time" />
+<img src="https://komarev.com/ghpvc/?username=antonocik&style=flat-square&color=1d4ed8&label=profile+views" alt="Profile views" />
+<img src="https://img.shields.io/badge/open%20to-freelance%20%26%20full--time-22c55e?style=flat-square" alt="Open to freelance and full-time" />
 
-<sub><a href="./README.en.md">English version</a></sub>
+<sub><a href="./README.id.md">Versi Bahasa Indonesia</a></sub>
 
 </div>
 
 ---
 
-| 🎯 Yang saya bangun | 🧰 Yang saya pakai | 🌏 Di mana |
+| 🎯 What I build | 🧰 What I use | 🌏 Where |
 | :--- | :--- | :--- |
-| Pipeline konten AI, sistem internal, dan aplikasi web — dari riset sampai publikasi. | Python, TypeScript, PHP, Rust, Go; FastAPI, Vue, React, MySQL. | Indonesia. Terbuka untuk freelance dan full-time. |
+| AI content pipelines, internal systems and web apps — from research to publishing. | Python, TypeScript, PHP, Rust, Go; FastAPI, Vue, React, MySQL. | Indonesia. Open to freelance and full-time. |
 
-**Isi:** [Tentang](#tentang) · [Proyek pilihan](#proyek-pilihan) · [Perkakas CLI](#perkakas-cli-rust) · [Repo lainnya](#repo-lainnya) · [Demo langsung](#demo-langsung) · [Teknologi](#teknologi) · [GitHub](#github) · [Kontak](#kontak)
+**Contents:** [About](#about) · [Selected work](#selected-work) · [CLI tools](#command-line-tools-rust) · [More repositories](#more-repositories) · [Live demos](#live-demos) · [Stack](#stack) · [GitHub](#github) · [Contact](#contact)
 
-## Tentang
+## About
 
-Full-stack developer sekaligus computational chemist yang berbasis di Indonesia. Saya
-sebagian besar bekerja dengan Python, TypeScript, dan PHP. Proyek yang paling sering saya
-kerjakan adalah proyek yang mengubah pekerjaan manual yang lambat menjadi pipeline yang
-jalan sendiri.
+Full-stack developer and computational chemist based in Indonesia. I work mostly in
+Python, TypeScript and PHP, and the projects I keep coming back to are the ones that
+take a slow manual job and turn it into a pipeline that runs itself.
 
-- 🧠 **Pipeline konten AI** — riset, naskah, narasi, render, dan publikasi, tersambung jadi satu.
-- 🏢 **Sistem internal** — aplikasi ERP, rumah sakit, absensi, dan intranet di atas PHP/MySQL dengan AdminLTE.
-- 🎨 **Front-end** — Vue, React, dan Three.js kalau proyeknya memang butuh lebih dari template.
+- 🧠 **AI content pipelines** — research, script, narration, render and publish, wired end to end.
+- 🏢 **Internal systems** — ERP, hospital, attendance and intranet apps, built on PHP/MySQL with AdminLTE.
+- 🎨 **Front-end craft** — Vue, React and Three.js when a project deserves more than a template.
 
-Kalau butuh bahan belajar: [sumber-belajar-developer](https://github.com/antonocik/sumber-belajar-developer).
+If you are looking for learning material: [sumber-belajar-developer](https://github.com/antonocik/sumber-belajar-developer).
 
-## Proyek pilihan
+## Selected work
 
 <table>
   <tr>
     <td width="33%" valign="top">
       <h3>🛍️ <a href="https://github.com/antonocik/reselai">reselai</a></h3>
-      <p>Asisten AI untuk reseller Shopee: riset produk, generator listing, kalkulator profit, asisten chat, dan konten promosi. Semua modul jalan tanpa API key.</p>
+      <p>AI assistant for Shopee resellers: product research, listing generator, profit calculator, chat assistant and promo content. Every module works without an API key.</p>
       <p><code>JavaScript</code> <code>Python</code> <code>FastAPI</code></p>
       <p><a href="https://antonocik.github.io/reselai/"><b>Demo →</b></a></p>
     </td>
     <td width="33%" valign="top">
       <h3>🛡️ <a href="https://github.com/antonocik/ANAv">ANAv</a></h3>
-      <p>Antivirus desktop modular untuk Windows: proteksi real-time, pemindaian signature dan ClamAV, ransomware shield, monitor jaringan, karantina terenkripsi, dan UI desktop.</p>
+      <p>Modular desktop antivirus for Windows: real-time protection, signature and ClamAV scanning, ransomware shield, network monitor, encrypted quarantine and a desktop UI.</p>
       <p><code>Python</code> <code>CustomTkinter</code> <code>SQLite</code></p>
       <p><a href="https://antonocik.github.io/ANAv/"><b>Demo →</b></a></p>
     </td>
     <td width="33%" valign="top">
       <h3>🎨 <a href="https://github.com/antonocik/NebulaAI">NebulaAI</a></h3>
-      <p>Studio kreatif di browser: chat streaming, pembuatan gambar, klip video WebM, dan galeri dalam satu kanvas. Tanpa akun dan tanpa build step.</p>
+      <p>Creative studio in the browser: streaming chat, image generation, WebM video clips and a gallery on one canvas. No account, no build step.</p>
       <p><code>JavaScript</code></p>
       <p><a href="https://antonocik.github.io/NebulaAI/"><b>Demo →</b></a></p>
     </td>
   </tr>
 </table>
 
-| Proyek | Isinya | Teknologi | Demo |
+| Project | What it does | Stack | Demo |
 | :--- | :--- | :--- | :---: |
-| [ai-content-generator](https://github.com/antonocik/ai-content-generator) | API dan UI web untuk artikel blog, caption, email, dan copy iklan. Bisa jalan offline tanpa API key. | Python · FastAPI | [Buka](https://antonocik.github.io/ai-content-generator/) |
-| [storyreel-studio](https://github.com/antonocik/storyreel-studio) | Mengubah ide cerita menjadi video jadi: naskah LLM, ilustrasi AI, narasi, subtitle, lalu dirakit dengan ffmpeg. | Python · FastAPI · ffmpeg | [Buka](https://antonocik.github.io/storyreel-studio/) |
-| [lumora-studio](https://github.com/antonocik/lumora-studio) | Studio film di browser. Satu brief menjadi storyboard enam adegan, caption, visual arsip, dan ekspor WebM — tanpa login dan tanpa API key. | TypeScript · Vite | [Buka](https://antonocik.github.io/lumora-studio/) |
-| [autotube](https://github.com/antonocik/autotube) | Orkestrator CLI dan web untuk produksi YouTube: riset tren, strategi, copywriting, humanisasi naskah, render video, lalu publikasi terjadwal. | Python · FastAPI | [Buka](https://antonocik.github.io/autotube/) |
-| [SIMRS](https://github.com/antonocik/SIMRS) | Sistem informasi manajemen rumah sakit: registrasi, rekam medis, farmasi, billing, dan layar antrian, lengkap dengan hak akses per modul dan log aktivitas. | PHP · MySQL · AdminLTE | — |
-| [db_erp_sap](https://github.com/antonocik/db_erp_sap) | ERP persediaan: produk, supplier, purchase order, sales order, stok, pembayaran, dan laporan keuangan. Perubahan stok dan kas dibungkus transaksi database. | PHP · MySQL · Bootstrap 5 | — |
-| [MacFolio](https://github.com/antonocik/MacFolio) | Dashboard portofolio trading: posisi, P&L berjalan, rincian alokasi, dan tiket transaksi yang menghitung harga rata-rata. | Vue 3 · Vite | — |
-| [3D-Neon-Lightbulb](https://github.com/antonocik/3D-Neon-Lightbulb) | Lampu neon interaktif di browser: kaca refraktif, filamen spiral, dan bloom post-processing sungguhan. | Three.js · WebGL | — |
+| [ai-content-generator](https://github.com/antonocik/ai-content-generator) | Content API and web UI for blog posts, captions, emails and ad copy. Provider-agnostic, works offline with no API key. | Python · FastAPI | [Open](https://antonocik.github.io/ai-content-generator/) |
+| [storyreel-studio](https://github.com/antonocik/storyreel-studio) | Turns a story idea into a finished video: LLM script, AI art, narration, subtitles, ffmpeg assembly. | Python · FastAPI · ffmpeg | [Open](https://antonocik.github.io/storyreel-studio/) |
+| [lumora-studio](https://github.com/antonocik/lumora-studio) | Browser film studio. One brief becomes a six-scene storyboard, captions, archive visuals and a WebM export — no login, no API key. | TypeScript · Vite | [Open](https://antonocik.github.io/lumora-studio/) |
+| [autotube](https://github.com/antonocik/autotube) | CLI and web orchestrator for YouTube production: trend research, strategy, copywriting, script humanization, video rendering, then scheduled publishing. | Python · FastAPI | [Open](https://antonocik.github.io/autotube/) |
+| [SIMRS](https://github.com/antonocik/SIMRS) | Hospital management system: registration, medical records, pharmacy, billing and a queue display, with per-module permissions and an audit log. | PHP · MySQL · AdminLTE | — |
+| [db_erp_sap](https://github.com/antonocik/db_erp_sap) | Inventory ERP: products, suppliers, purchase and sales orders, stock, payments and financial reports. Stock and cash changes run inside database transactions. | PHP · MySQL · Bootstrap 5 | — |
+| [MacFolio](https://github.com/antonocik/MacFolio) | Trading portfolio dashboard: positions, live P&L, allocation breakdown and a trade ticket that calculates the average price. | Vue 3 · Vite | — |
+| [3D-Neon-Lightbulb](https://github.com/antonocik/3D-Neon-Lightbulb) | Interactive neon bulb with refractive glass, a spiral filament and real bloom post-processing. | Three.js · WebGL | — |
 
-## Perkakas CLI (Rust)
+## Command-line tools (Rust)
 
-Delapan alat kecil tanpa dependensi pihak ketiga, masing-masing dengan test dan README
-yang menyebutkan batasannya.
+Eight small tools with no third-party dependencies, each with tests and a README that
+spells out its limitations:
 
-| Alat | Kegunaan |
+| Tool | What it does |
 | :--- | :--- |
-| [binpeek](https://github.com/antonocik/binpeek) | Baca struktur binary: header ELF/PE, string, entropi per section. |
-| [filetype](https://github.com/antonocik/filetype) | Tebak format file dari magic number, termasuk subtipe RIFF, MP4, dan PE. |
-| [hexview](https://github.com/antonocik/hexview) | Hex dump, cari pola teks atau hex, diff dua file per byte. |
-| [loovx](https://github.com/antonocik/loovx) | Baca database definisi virus `.loov`: dekripsi, daftar entri dan nama, lookup, diff dua revisi. Satu repo juga memuat `loovguard` (pemindai signature dengan karantina terenkripsi) dan Vigil, konsol antivirus desktop. |
-| [pcap-peek](https://github.com/antonocik/pcap-peek) | Baca capture pcap: Ethernet, IP, TCP/UDP, ringkasan protokol, output JSON. |
-| [portscan](https://github.com/antonocik/portscan) | Pemindai port TCP dengan timeout, worker pool, dan output JSON. |
-| [pemkit](https://github.com/antonocik/pemkit) | Baca PEM dan sertifikat X.509, fingerprint SHA-256, DER ke PEM. |
-| [repoaudit](https://github.com/antonocik/repoaudit) | Nilai profil GitHub seperti portofolio: repo kosong, metadata hilang, dan skor yang bisa dipasang di README. |
+| [binpeek](https://github.com/antonocik/binpeek) | Read a binary's structure: ELF/PE headers, strings, per-section entropy. |
+| [filetype](https://github.com/antonocik/filetype) | Guess a file's format from its magic number, including RIFF, MP4 and PE subtypes. |
+| [hexview](https://github.com/antonocik/hexview) | Hex dump, search by text or hex, byte-level diff of two files. |
+| [loovx](https://github.com/antonocik/loovx) | Read `.loov` virus-definition databases: decrypt, list entries and names, look up values, diff two revisions. The same repo carries `loovguard` (a signature scanner with an encrypted quarantine) and Vigil, a desktop antivirus console. |
+| [pcap-peek](https://github.com/antonocik/pcap-peek) | Read pcap captures: Ethernet, IP, TCP/UDP, protocol summary, JSON output. |
+| [portscan](https://github.com/antonocik/portscan) | TCP connect scanner with timeouts, a worker pool and JSON output. |
+| [pemkit](https://github.com/antonocik/pemkit) | Read PEM and X.509 certificates, SHA-256 fingerprints, DER to PEM. |
+| [repoaudit](https://github.com/antonocik/repoaudit) | Audit a GitHub profile like a portfolio: empty repos, missing metadata, and a score you can embed in your README. |
 
-## Repo lainnya
+## More repositories
 
 <details>
-<summary><b>🏢 Sistem internal</b> — ERP, rumah sakit, absensi, dan intranet</summary>
+<summary><b>🏢 Internal systems</b> — ERP, hospital, attendance and intranet</summary>
 
-- [FacePresence](https://github.com/antonocik/FacePresence) — absensi karyawan dengan pengenalan wajah (face-api.js) di atas PHP dan MySQL, plus installer lintas platform.
-- [AplikasiAttendence](https://github.com/antonocik/AplikasiAttendence) — absensi dengan dashboard AdminLTE 4, sesi login, rekap bulanan, dan ekspor CSV.
-- [companyportal](https://github.com/antonocik/companyportal) — portal internal React, Vite, dan TypeScript: pengumuman, direktori, cuti, dan helpdesk.
-- [toko](https://github.com/antonocik/toko) — POS dan inventaris untuk toko bahan bangunan: entri penjualan cepat, struk, faktur A4, laporan, dan ekspor CSV.
+- [FacePresence](https://github.com/antonocik/FacePresence) — employee attendance with face recognition (face-api.js) on PHP and MySQL, plus a cross-platform installer.
+- [AplikasiAttendence](https://github.com/antonocik/AplikasiAttendence) — attendance app with an AdminLTE 4 dashboard, login sessions, monthly recap and CSV export.
+- [companyportal](https://github.com/antonocik/companyportal) — internal portal in React, Vite and TypeScript: announcements, directory, leave and helpdesk.
+- [toko](https://github.com/antonocik/toko) — point-of-sale and inventory for a building-materials store: fast sales entry, receipts, A4 invoices, reports and CSV export.
 
 </details>
 
 <details>
-<summary><b>🎬 Pipeline konten</b> — dari riset tren sampai publikasi</summary>
+<summary><b>🎬 Content pipelines</b> — from trend research to publishing</summary>
 
-- [creator-os](https://github.com/antonocik/creator-os) — satu agent yang menyambungkan lima tool jadi pipeline konten: riset tren, copy, humanisasi, video, publikasi, lalu analytics.
-- [social-video-agent](https://github.com/antonocik/social-video-agent) — menulis naskah, merender video 1080×1920 dengan narasi, lalu mengunggah ke Shorts, TikTok, dan Reels.
-- [sosmed-agent](https://github.com/antonocik/sosmed-agent) — agent lokal untuk konten media sosial: riset tren, strategi, caption, humanisasi, video vertikal, dan jadwal lewat Postiz.
-
-</details>
-
-<details>
-<summary><b>🖥️ Front-end dan visual</b> — antarmuka yang tidak berhenti di template</summary>
-
-- [MarbelAIv2](https://github.com/antonocik/MarbelAIv2) — ruang kerja AI gratis: chat, pembuatan gambar, dan ilustrasi video, tanpa akun.
-- [NUSA](https://github.com/antonocik/NUSA) — situs studio arsitektur fiktif, ditulis dari nol tanpa foto stok.
-- [AIInfluencerBuilder](https://github.com/antonocik/AIInfluencerBuilder) — halaman tunggal untuk membangun identitas AI influencer plus tiga paket prompt visual.
+- [creator-os](https://github.com/antonocik/creator-os) — one agent that links five tools into a content pipeline: trend research, copy, humanizing, video, publishing, then analytics.
+- [social-video-agent](https://github.com/antonocik/social-video-agent) — writes a script, renders a 1080×1920 video with narration, then uploads to Shorts, TikTok and Reels.
+- [sosmed-agent](https://github.com/antonocik/sosmed-agent) — local agent for social content: trend research, strategy, captions, humanizing, vertical video and scheduling through Postiz.
 
 </details>
 
 <details>
-<summary><b>🐧 Sistem operasi dan grafis</b> — distro, shell, dan renderer dari nol</summary>
+<summary><b>🖥️ Front-end and visual</b> — interfaces that go past the template</summary>
 
-- [nusantara-os](https://github.com/antonocik/nusantara-os) — distro Linux berbasis Arch ala Garuda: KDE Plasma, BTRFS dengan Snapper, dan tuning gaming.
-- [rushos](https://github.com/antonocik/rushos) — Debian trixie yang bisa di-boot dengan `rush-sh` sebagai shell login.
-- [build-your-own-3d-renderer](https://github.com/antonocik/build-your-own-3d-renderer) — skill OpenHands untuk menulis 3D renderer dari nol, tanpa OpenGL atau three.js.
+- [MarbelAIv2](https://github.com/antonocik/MarbelAIv2) — free AI workspace: chat, image generation and video illustration, no account.
+- [NUSA](https://github.com/antonocik/NUSA) — site for a fictional architecture studio, written from scratch with no stock photos.
+- [AIInfluencerBuilder](https://github.com/antonocik/AIInfluencerBuilder) — single page that builds an AI influencer identity plus three ready-to-use visual prompt packs.
 
 </details>
 
-## Demo langsung
+<details>
+<summary><b>🐧 Operating systems and graphics</b> — distros, shells and renderers from scratch</summary>
 
-Sebagian besar bisa dicoba langsung di browser, tanpa instalasi.
+- [nusantara-os](https://github.com/antonocik/nusantara-os) — Arch-based Linux distro in the spirit of Garuda: KDE Plasma, BTRFS with Snapper and gaming tuning.
+- [rushos](https://github.com/antonocik/rushos) — bootable Debian trixie image with `rush-sh` as the login shell.
+- [build-your-own-3d-renderer](https://github.com/antonocik/build-your-own-3d-renderer) — OpenHands skill for writing a 3D renderer from scratch, no OpenGL or three.js.
 
-### Studio dan pipeline
+</details>
 
-| Demo | Yang bisa dicoba |
+## Live demos
+
+Most of these run straight in the browser, with no install.
+
+### Studios and pipelines
+
+| Demo | What you can try |
 | :--- | :--- |
-| [Nebula AI](https://antonocik.github.io/NebulaAI/) | Studio kreatif: chat, gambar, dan klip video |
-| [ReselAI](https://antonocik.github.io/reselai/) | Asisten AI reseller Shopee: riset produk, listing, profit |
-| [An AV](https://antonocik.github.io/ANAv/) | Dashboard antivirus: status proteksi dan unduhan rilis |
-| [AI Content Generator](https://antonocik.github.io/ai-content-generator/) | UI studio konten |
-| [StoryReel Studio](https://antonocik.github.io/storyreel-studio/) | Pipeline video cerita |
-| [Lumora Studio](https://antonocik.github.io/lumora-studio/) | Studio film di browser |
-| [AutoTube](https://antonocik.github.io/autotube/) | Orkestrator pipeline YouTube |
-| [Creator OS](https://antonocik.github.io/creator-os/) | Situs hasil pipeline konten |
-| [Social Video Agent](https://antonocik.github.io/social-video-agent/) | Dashboard agent video pendek |
-| [Marbel AI](https://antonocik.github.io/MarbelAIv2/) | Ruang kerja chat AI |
-| [NUSA](https://antonocik.github.io/NUSA/) | Situs studio arsitektur, ditulis dari nol |
+| [Nebula AI](https://antonocik.github.io/NebulaAI/) | Creative studio: chat, images and video clips |
+| [ReselAI](https://antonocik.github.io/reselai/) | Shopee reseller AI assistant: product research, listings, profit |
+| [An AV](https://antonocik.github.io/ANAv/) | Antivirus dashboard: protection status and release downloads |
+| [AI Content Generator](https://antonocik.github.io/ai-content-generator/) | Content studio UI |
+| [StoryReel Studio](https://antonocik.github.io/storyreel-studio/) | Story-video pipeline |
+| [Lumora Studio](https://antonocik.github.io/lumora-studio/) | Browser film studio |
+| [AutoTube](https://antonocik.github.io/autotube/) | YouTube pipeline orchestrator |
+| [Creator OS](https://antonocik.github.io/creator-os/) | Site produced by the content pipeline |
+| [Social Video Agent](https://antonocik.github.io/social-video-agent/) | Short-video agent dashboard |
+| [Marbel AI](https://antonocik.github.io/MarbelAIv2/) | AI chat workspace |
+| [NUSA](https://antonocik.github.io/NUSA/) | Architecture studio site, written from scratch |
 
-### Eksperimen kecil
+### Smaller experiments
 
-| Demo | Yang bisa dicoba |
+| Demo | What you can try |
 | :--- | :--- |
-| [VOLTRA](https://antonocik.github.io/voltra-ev/) | Landing brand EV fiktif |
-| [TensorFlow.js Image Detector](https://antonocik.github.io/tfjs-image-detector/) | Klasifikasi gambar dan deteksi objek, tanpa upload |
-| [TV Word](https://antonocik.github.io/tv-word-online/) | Browser channel IPTV publik |
-| [BrainMetrics](https://antonocik.github.io/brainmetrics-iq-test/) | Kuis psikometri dengan laporan skor |
-| [Gerabah Prayogi](https://antonocik.github.io/gerabah-prayogi/) | Situs studio kerajinan tanah liat |
-| [LuxuryDrive](https://antonocik.github.io/luxurydrive-rental/) | Landing sewa mobil premium |
+| [VOLTRA](https://antonocik.github.io/voltra-ev/) | Landing page for a fictional EV brand |
+| [TensorFlow.js Image Detector](https://antonocik.github.io/tfjs-image-detector/) | Image classification and object detection, no upload |
+| [TV Word](https://antonocik.github.io/tv-word-online/) | Public IPTV channel browser |
+| [BrainMetrics](https://antonocik.github.io/brainmetrics-iq-test/) | Psychometric quiz with a score report |
+| [Gerabah Prayogi](https://antonocik.github.io/gerabah-prayogi/) | Clay-craft studio site |
+| [LuxuryDrive](https://antonocik.github.io/luxurydrive-rental/) | Premium car rental landing page |
 
-## Teknologi
+## Stack
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,ts,js,php,go,rust,react,vue,nextjs,nodejs,nestjs,tailwind,postgres,mysql,mongo,docker,githubactions,aws,linux&theme=dark&perline=10" alt="Python, TypeScript, JavaScript, PHP, Go, Rust, React, Vue, Next.js, Node.js, NestJS, Tailwind, PostgreSQL, MySQL, MongoDB, Docker, GitHub Actions, AWS, Linux" />
@@ -179,39 +178,39 @@ Sebagian besar bisa dicoba langsung di browser, tanpa instalasi.
 ## GitHub
 
 <p align="center">
-  <img width="32%" src="profile-summary-card-output/tokyonight/3-stats.svg" alt="Statistik GitHub" />
-  <img width="32%" src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repo per bahasa" />
-  <img width="32%" src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Bahasa commit" />
+  <img width="32%" src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
+  <img width="32%" src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language" />
+  <img width="32%" src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most commit language" />
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=antonocik&theme=tokyonight&hide_border=true" alt="Streak kontribusi" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=antonocik&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/snake.svg" />
-    <img alt="Grafik kontribusi" src="assets/snake.svg" width="100%" />
+    <img alt="Contribution graph" src="assets/snake.svg" width="100%" />
   </picture>
 </p>
 
 <p align="center">
-  <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="Riwayat kontribusi sebagai kota 3D" width="100%" />
+  <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="Contribution history as a 3D city" width="100%" />
 </p>
 
-## Kontak
+## Contact
 
 <div align="center">
 
-**Terbuka untuk kerja freelance maupun full-time** di bidang developer tooling, otomasi, dan sistem internal.
+**Open to freelance and full-time work** on developer tooling, automation and internal systems.
 
 <a href="mailto:antonocik1@gmail.com"><img src="https://img.shields.io/badge/Email-antonocik1%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://antonocik.github.io/antonocik/"><img src="https://img.shields.io/badge/Situs-antonocik.github.io-1d4ed8?style=for-the-badge&logo=githubpages&logoColor=white" alt="Situs" /></a>
-<a href="https://github.com/antonocik?tab=repositories"><img src="https://img.shields.io/badge/Repositori-Semua%20proyek-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositori" /></a>
+<a href="https://antonocik.github.io/antonocik/"><img src="https://img.shields.io/badge/Site-antonocik.github.io-1d4ed8?style=for-the-badge&logo=githubpages&logoColor=white" alt="Site" /></a>
+<a href="https://github.com/antonocik?tab=repositories"><img src="https://img.shields.io/badge/Repositories-All%20projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 
 </div>
 
 <div align="center">
-  <sub>Bahasa Indonesia · <a href="./README.en.md">English</a></sub>
+  <sub>English · <a href="./README.id.md">Bahasa Indonesia</a></sub>
 </div>
