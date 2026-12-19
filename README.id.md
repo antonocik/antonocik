@@ -74,6 +74,9 @@ Kalau butuh bahan belajar: [sumber-belajar-developer](https://github.com/antonoc
 | [db_erp_sap](https://github.com/antonocik/db_erp_sap) | ERP persediaan: produk, supplier, purchase order, sales order, stok, pembayaran, dan laporan keuangan. Perubahan stok dan kas dibungkus transaksi database. | PHP · MySQL · Bootstrap 5 | — |
 | [MacFolio](https://github.com/antonocik/MacFolio) | Dashboard portofolio trading: posisi, P&L berjalan, rincian alokasi, dan tiket transaksi yang menghitung harga rata-rata. | Vue 3 · Vite | — |
 | [3D-Neon-Lightbulb](https://github.com/antonocik/3D-Neon-Lightbulb) | Lampu neon interaktif di browser: kaca refraktif, filamen spiral, dan bloom post-processing sungguhan. | Three.js · WebGL | — |
+| [chemscreen](https://github.com/antonocik/chemscreen) | Konsol skrining senyawa: triase ADMET dan deskriptor untuk 1.346 senyawa, dengan riwayat eksperimen dan ekspor yang bisa direproduksi. | Python · FastAPI · React · RDKit | [Buka](https://antonocik.github.io/chemscreen/) |
+| [sorai](https://github.com/antonocik/sorai) | Ekosistem media sosial hybrid self-hosted: mikroblog, galeri visual, video panjang dan pendek, live streaming, monetisasi kreator, dan DM real-time dalam satu monorepo. | Next.js · Expo · Fastify · Prisma | [Buka](https://antonocik.github.io/sorai/) |
+| [localdiff-guard](https://github.com/antonocik/localdiff-guard) | Pemindaian keamanan lokal atas diff git: secret bocor, pola berisiko, dan dependensi rentan, sebelum push. | TypeScript · npm | [npm](https://www.npmjs.com/package/localdiff-guard) |
 
 ## Perkakas CLI (Rust)
 
@@ -94,11 +97,21 @@ yang menyebutkan batasannya.
 ## Repo lainnya
 
 <details>
+<summary><b>🧪 Sains dan simulasi</b> — perkakas kimia dan telemetri klaster</summary>
+
+- [molrunner](https://github.com/antonocik/molrunner) — web runner untuk kalkulasi molekul: unggah SMILES atau SDF, validasi dengan RDKit, jalankan pencarian konformer di worker, lalu baca energi medan gaya, properti molekul, dan struktur 3D.
+- [hpcmon](https://github.com/antonocik/hpcmon) — dashboard real-time untuk klaster HPC: antrean job, telemetri CPU, memori, dan GPU, plus parser log yang mengubah output solver jadi metrik dan alert.
+
+</details>
+
+<details>
 <summary><b>🏢 Sistem internal</b> — ERP, rumah sakit, absensi, dan intranet</summary>
 
 - [FacePresence](https://github.com/antonocik/FacePresence) — absensi karyawan dengan pengenalan wajah (face-api.js) di atas PHP dan MySQL, plus installer lintas platform.
 - [AplikasiAttendence](https://github.com/antonocik/AplikasiAttendence) — absensi dengan dashboard AdminLTE 4, sesi login, rekap bulanan, dan ekspor CSV.
+- [ATTENDANCE](https://github.com/antonocik/ATTENDANCE) — sistem absensi di atas HTML, Node.js, dan MySQL dengan antarmuka yang berfokus pada gerak.
 - [companyportal](https://github.com/antonocik/companyportal) — portal internal React, Vite, dan TypeScript: pengumuman, direktori, cuti, dan helpdesk.
+- [CompanyPortalv3.0.0](https://github.com/antonocik/CompanyPortalv3.0.0) — intranet perusahaan di atas PHP 8 dan MySQL dengan AdminLTE 4: departemen, karyawan, pengumuman, dokumen, dan berbagi file internal.
 - [toko](https://github.com/antonocik/toko) — POS dan inventaris untuk toko bahan bangunan: entri penjualan cepat, struk, faktur A4, laporan, dan ekspor CSV.
 
 </details>
@@ -107,8 +120,20 @@ yang menyebutkan batasannya.
 <summary><b>🎬 Pipeline konten</b> — dari riset tren sampai publikasi</summary>
 
 - [creator-os](https://github.com/antonocik/creator-os) — satu agent yang menyambungkan lima tool jadi pipeline konten: riset tren, copy, humanisasi, video, publikasi, lalu analytics.
+- [autotube-compiler](https://github.com/antonocik/autotube-compiler) — orkestrator CLI dan web yang merangkai lima tahap jadi satu pipeline YouTube: riset tren, copywriting, humanisasi, render video, dan publikasi.
+- [ytagent](https://github.com/antonocik/ytagent) — agent AI yang merencanakan, menulis draf, mengunggah, dan menjadwalkan konten YouTube lewat YouTube Data API v3, dan bisa menduplikasi konten ke channel kedua.
+- [youtube-auto-clipper](https://github.com/antonocik/youtube-auto-clipper) — clipper YouTube satu halaman: cari video, pilih rentang, lalu siapkan sisa langkah pasca-produksi sebagai tab.
 - [social-video-agent](https://github.com/antonocik/social-video-agent) — menulis naskah, merender video 1080×1920 dengan narasi, lalu mengunggah ke Shorts, TikTok, dan Reels.
 - [sosmed-agent](https://github.com/antonocik/sosmed-agent) — agent lokal untuk konten media sosial: riset tren, strategi, caption, humanisasi, video vertikal, dan jadwal lewat Postiz.
+- [AI-Content-Studio-ID](https://github.com/antonocik/AI-Content-Studio-ID) — AI Content Studio versi Bahasa Indonesia: UI Next.js, backend FastAPI, dan dokumentasi Indonesia.
+
+</details>
+
+<details>
+<summary><b>🤖 Agent dan asisten</b> — dipasang lokal, tanpa Docker</summary>
+
+- [multitalent-agent](https://github.com/antonocik/multitalent-agent) — agent AI multi-talent yang dipasang di komputer sendiri (Windows, Linux, macOS): membaca dan menulis file, menjalankan Python dan perintah terminal, mencari di web, dan menyimpan catatan antar sesi.
+- [sahabat-belajar-ai](https://github.com/antonocik/sahabat-belajar-ai) — pendamping belajar AI untuk pelajar dalam Bahasa Indonesia: menjelaskan topik, menggambar diagram, dan membacakan jawaban.
 
 </details>
 
@@ -116,8 +141,39 @@ yang menyebutkan batasannya.
 <summary><b>🖥️ Front-end dan visual</b> — antarmuka yang tidak berhenti di template</summary>
 
 - [MarbelAIv2](https://github.com/antonocik/MarbelAIv2) — ruang kerja AI gratis: chat, pembuatan gambar, dan ilustrasi video, tanpa akun.
+- [MarbelAI](https://github.com/antonocik/MarbelAI) — Marbel AI versi awal: chat web dan Android dengan proxy multi-model gratis, pembuatan gambar, dan mode ilustrasi video.
 - [NUSA](https://github.com/antonocik/NUSA) — situs studio arsitektur fiktif, ditulis dari nol tanpa foto stok.
 - [AIInfluencerBuilder](https://github.com/antonocik/AIInfluencerBuilder) — halaman tunggal untuk membangun identitas AI influencer plus tiga paket prompt visual.
+- [tv-word-online](https://github.com/antonocik/tv-word-online) — browser IPTV di halaman: memuat daftar channel publik dari iptv-org, menyaring per negara dan kategori, lalu memutar stream.
+- [brainmetrics-iq-test](https://github.com/antonocik/brainmetrics-iq-test) — kuis psikometri yang menilai profil kognitif 50 poin di browser dan mencetak laporan.
+- [tfjs-image-detector](https://github.com/antonocik/tfjs-image-detector) — klasifikasi gambar dan deteksi objek di browser dengan TensorFlow.js (MobileNet + COCO-SSD), tanpa unggah dan tanpa server.
+
+</details>
+
+<details>
+<summary><b>🌐 Situs dan landing page</b> — pekerjaan klien dan brand fiktif</summary>
+
+- [Antonoprofile](https://github.com/antonocik/Antonoprofile) — situs portofolio pribadi.
+- [sunshine-international-school](https://github.com/antonocik/sunshine-international-school) — situs Sunshine International School.
+- [AnimeScenery](https://github.com/antonocik/AnimeScenery) — halaman pemandangan animasi responsif dengan HTML, CSS, dan JavaScript.
+- [gerabah-prayogi](https://github.com/antonocik/gerabah-prayogi) — situs Gerabah Prayogi, studio kerajinan tanah liat di Purbalingga: cerita studio, koleksi, dan cara memesan.
+- [voltra-ev](https://github.com/antonocik/voltra-ev) — landing site VOLTRA, brand EV fiktif asal Indonesia: tiga model, arsitektur 800V, performa, dan keberlanjutan.
+- [luxurydrive-rental](https://github.com/antonocik/luxurydrive-rental) — landing sewa mobil premium: armada, tingkatan layanan, dan formulir pemesanan.
+
+</details>
+
+<details>
+<summary><b>🧩 Utilitas web kecil</b> — alat satu halaman, tanpa backend</summary>
+
+- [devsnippet](https://github.com/antonocik/devsnippet) — pustaka potongan kode dengan pencarian, kategori, dan syntax highlighting.
+- [qrforge](https://github.com/antonocik/qrforge) — generator QR kustom dengan warna, ukuran, dan ekspor PNG.
+- [habittracker](https://github.com/antonocik/habittracker) — pelacak kebiasaan harian dengan streak mingguan dan statistik penyelesaian.
+- [unitconvert](https://github.com/antonocik/unitconvert) — konverter satuan untuk panjang, berat, suhu, mata uang, dan penyimpanan digital.
+- [weathernow](https://github.com/antonocik/weathernow) — dashboard cuaca kota di atas API gratis Open-Meteo, dengan prakiraan tujuh hari.
+- [passgen](https://github.com/antonocik/passgen) — generator password dengan indikator kekuatan dan salin sekali klik.
+- [markdownnote](https://github.com/antonocik/markdownnote) — editor catatan Markdown dengan pratinjau langsung dan ekspor ke .md atau .html.
+- [pomodorofocus](https://github.com/antonocik/pomodorofocus) — timer Pomodoro dengan durasi fokus dan istirahat kustom, isyarat suara, dan ringkasan sesi harian.
+- [taskflow-pro](https://github.com/antonocik/taskflow-pro) — manajer tugas browser dengan kategori, prioritas, tenggat, filter, pencarian, dan penyimpanan LocalStorage.
 
 </details>
 
@@ -126,7 +182,16 @@ yang menyebutkan batasannya.
 
 - [nusantara-os](https://github.com/antonocik/nusantara-os) — distro Linux berbasis Arch ala Garuda: KDE Plasma, BTRFS dengan Snapper, dan tuning gaming.
 - [rushos](https://github.com/antonocik/rushos) — Debian trixie yang bisa di-boot dengan `rush-sh` sebagai shell login.
+- [rust-os-2gb](https://github.com/antonocik/rust-os-2gb) — dua proyek dalam satu repo: remix Ubuntu untuk RAM 2 GB dengan tampilan ala Zorin OS, dan kernel yang ditulis dari nol dengan Rust.
 - [build-your-own-3d-renderer](https://github.com/antonocik/build-your-own-3d-renderer) — skill OpenHands untuk menulis 3D renderer dari nol, tanpa OpenGL atau three.js.
+
+</details>
+
+<details>
+<summary><b>🛠️ Perkakas developer</b> — pemeriksa, konfigurasi, dan skill</summary>
+
+- [openhands-llm-config](https://github.com/antonocik/openhands-llm-config) — profil LLM dan koneksi provider untuk OpenHands: router FreeLLMAPI plus model lokal Ollama.
+- [remotion-skill](https://github.com/antonocik/remotion-skill) — skill OpenHands untuk Remotion: video lima menit "100 tahun animasi" yang digerakkan satu file skrip.
 
 </details>
 
@@ -147,8 +212,20 @@ Sebagian besar bisa dicoba langsung di browser, tanpa instalasi.
 | [AutoTube](https://antonocik.github.io/autotube/) | Orkestrator pipeline YouTube |
 | [Creator OS](https://antonocik.github.io/creator-os/) | Situs hasil pipeline konten |
 | [Social Video Agent](https://antonocik.github.io/social-video-agent/) | Dashboard agent video pendek |
-| [Marbel AI](https://antonocik.github.io/MarbelAIv2/) | Ruang kerja chat AI |
+| [Marbel AI v2](https://antonocik.github.io/MarbelAIv2/) | Ruang kerja chat AI |
 | [NUSA](https://antonocik.github.io/NUSA/) | Situs studio arsitektur, ditulis dari nol |
+| [AutoTube Compiler](https://antonocik.github.io/autotube-compiler/) | Compiler pipeline YouTube lima tahap |
+| [Marbel AI v1](https://antonocik.github.io/MarbelAI/) | Chat AI versi awal: proxy multi-model, gambar, ilustrasi video |
+| [Sahabat Belajar AI](https://antonocik.github.io/sahabat-belajar-ai/) | Pendamping belajar Indonesia: chat, diagram, suara |
+| [YouTube Auto Clipper](https://antonocik.github.io/youtube-auto-clipper/) | Potong rentang YouTube, tab pasca-produksi |
+
+### Sains dan sosial
+
+| Demo | Yang bisa dicoba |
+| :--- | :--- |
+| [ChemScreen](https://antonocik.github.io/chemscreen/) | Skrining senyawa: triase ADMET, riwayat eksperimen, ekspor |
+| [MolRunner](https://antonocik.github.io/molrunner/) | Runner molekul: input SMILES/SDF, konformer, tampilan 3D |
+| [Sorai](https://antonocik.github.io/sorai/) | Ekosistem media sosial self-hosted |
 
 ### Eksperimen kecil
 
