@@ -219,6 +219,18 @@ Also used: FastAPI, Three.js, Vite, SQLite, ffmpeg, AdminLTE.
   <img width="60%" src="https://streak-stats.demolab.com?user=antonocik&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 </p>
 
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/snake.svg" />
+    <img alt="Contribution graph" src="assets/snake.svg" width="100%" />
+  </picture>
+</p>
+
+<p align="left">
+  <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="Contribution history as a 3D city" width="100%" />
+</p>
+
 ## Contact
 
 <div align="center">
