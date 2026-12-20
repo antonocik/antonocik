@@ -1,8 +1,6 @@
 <div align="center">
 
-# Antono
-
-**Full-stack developer and computational chemist** · Indonesia
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1d4ed8&height=200&section=header&text=Antono&fontSize=58&fontColor=ffffff&animation=fadeIn&desc=Full-stack%20developer%20%C2%B7%20Computational%20Chemist%20%C2%B7%20Indonesia&descSize=16&descAlignY=64" width="100%" alt="Antono — full-stack developer and computational chemist" />
 
 [Email](mailto:antonocik1@gmail.com) · [Website](https://antonocik.github.io/antonocik/) · [Repositories](https://github.com/antonocik?tab=repositories)
 
