@@ -209,27 +209,25 @@ Also used: FastAPI, Three.js, Vite, SQLite, ffmpeg, AdminLTE.
 
 ## GitHub activity
 
-<p align="left">
-  <img width="32%" src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
-  <img width="32%" src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repositories per language" />
-  <img width="32%" src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most commit language" />
-</p>
+<div align="center">
 
-<p align="left">
-  <img width="60%" src="https://streak-stats.demolab.com?user=antonocik&theme=tokyonight&hide_border=true" alt="Contribution streak" />
-</p>
+<img width="100%" src="profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile overview: commits, pull requests, issues, stars and a one-year contribution calendar" />
 
-<p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/snake.svg" />
-    <img alt="Contribution graph" src="assets/snake.svg" width="100%" />
-  </picture>
-</p>
+<img width="49%" src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" /> <img width="49%" src="profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Commits by hour of day, Asia/Jakarta" />
 
-<p align="left">
-  <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="Contribution history as a 3D city" width="100%" />
-</p>
+<img width="49%" src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repositories per language" /> <img width="49%" src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most commit language" />
+
+<img width="72%" src="https://streak-stats.demolab.com?user=antonocik&theme=tokyonight&hide_border=true&border_radius=8" alt="Contribution streak" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/snake.svg" />
+  <img alt="Contribution graph" src="assets/snake.svg" width="100%" />
+</picture>
+
+<img src="profile-3d-contrib/profile-night-rainbow.svg" alt="Contribution history as a 3D city" width="100%" />
+
+</div>
 
 ## Contact
 
